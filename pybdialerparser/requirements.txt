@@ -1,0 +1,7 @@
+requests
+pyodbc
+pandas
+openpyxl
+reportlab
+pytz
+pywin32
